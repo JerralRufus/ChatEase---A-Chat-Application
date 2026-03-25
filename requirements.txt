@@ -1,0 +1,11 @@
+mysql-connector-python
+bcrypt
+deep-translator
+playsound
+gtts
+speechrecognition
+pillow
+opencv-python
+pyaudio
+numpy
+python-dotenv
